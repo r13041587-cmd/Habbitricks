@@ -1,0 +1,6 @@
+{
+  "name": "HABITVERSE",
+  "description": "Level Up Your Real Life with the ultimate gamified productivity system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
